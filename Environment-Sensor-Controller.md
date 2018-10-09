@@ -5,4 +5,4 @@ The environment sensor controller is the main sensing unit to collect the inform
 ![](https://github.com/mykhani/sensor_controller/blob/master/images/env_sensor.jpeg)
 
 # ESP8266 based WiFi connectivity board
-![](https://github.com/mykhani/sensor_controller/blob/master/images/env_sensor.jpeg)
+![](https://github.com/mykhani/sensor_controller/blob/master/images/esp_carrier_board.jpeg)
